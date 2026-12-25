@@ -1,0 +1,18 @@
+{
+  "name": "Bango",
+  "short_name": "Bango",
+  "description": "A banjo fretboard learning and tuning app.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#11171b",
+  "theme_color": "#171c20",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "516x516",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
